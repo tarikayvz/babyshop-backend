@@ -1,0 +1,11 @@
+target/
+uploads/
+.git/
+.settings/
+.classpath
+.project
+.env
+.env.*
+*.log
+*.txt
+src/main/resources/application-local.*

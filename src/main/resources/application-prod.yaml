@@ -1,0 +1,55 @@
+﻿spring:
+  datasource:
+    url: ${DB_URL}
+    username: ${DB_USERNAME}
+    password: ${DB_PASSWORD}
+
+  devtools:
+    restart:
+      enabled: false
+
+  jpa:
+    show-sql: false
+
+server:
+  forward-headers-strategy: framework
+  error:
+    include-message: never
+    include-stacktrace: never
+    include-binding-errors: never
+    include-exception: false
+
+logging:
+  level:
+    root: INFO
+    babyshop: INFO
+    org.hibernate.SQL: WARN
+    org.hibernate.orm.jdbc.bind: OFF
+
+springdoc:
+  api-docs:
+    enabled: false
+  swagger-ui:
+    enabled: false
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health
+  endpoint:
+    health:
+      show-details: never
+
+app:
+  payment:
+    provider: ${PAYMENT_PROVIDER}
+    callback-url: ${PAYMENT_CALLBACK_URL}
+    mock:
+      enabled: false
+
+  mail:
+    from: ${MAIL_FROM}
+    frontend-base-url: ${FRONTEND_BASE_URL}
+    cors:
+      allowed-origins: ${CORS_ALLOWED_ORIGINS}

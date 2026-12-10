@@ -1,0 +1,80 @@
+HELP.md
+target/
+.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+### STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### VS Code ###
+.vscode/
+
+
+/uploads/# Maven
+target/
+*.class
+
+# Eclipse
+.settings/
+.classpath
+.project
+.factorypath
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+application-local.yaml
+application-local.yml
+application-local.properties
+*.pem
+*.key
+*.p12
+*.jks
+
+# Storage and backups
+uploads/
+backups/
+*.backup
+*.dump
+
+# Logs and temporary files
+*.log
+*.bak
+*.tmp
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Local development notes
+/account-integration.txt
+/commerce-mail-integration.txt

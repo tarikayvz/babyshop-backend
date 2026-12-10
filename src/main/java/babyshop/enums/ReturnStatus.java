@@ -1,0 +1,20 @@
+package babyshop.enums;
+
+public enum ReturnStatus {
+
+    REQUESTED,
+    APPROVED,
+    REJECTED,
+    AWAITING_SHIPMENT,
+    SHIPPED,
+    RECEIVED,
+    INSPECTING,
+    REFUND_PENDING,
+    REFUNDED,
+    EXCHANGE_PENDING,
+    EXCHANGED,
+    COMPLETED,
+    CANCELLED,
+    REQUIRES_REVIEW
+
+}
